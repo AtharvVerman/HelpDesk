@@ -5,8 +5,43 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>HelpDesk</title>
     <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
 </head>
 <body>
-    <h3 class="heading">HelpDesk</h3>
+    <div class="sidebar">
+        <div id="heading">
+            <img id="help" src="helpdesk.jpg">
+            <h1 id="head">HelpDesk</h1>
+        </div>
+        <hr>
+        <nav id="navigation">
+            <a href="#" id="home" class="nav">
+                <i data-lucide="home"></i>
+                Home
+            </a>
+            <a href="#" id="c_ticket" class="nav">
+                <i data-lucide="plus-square"></i>
+                Create Ticket
+            </a>
+            <a href="#" id="m_ticket" class="nav">
+                <i data-lucide="ticket"></i>
+                My Tickets
+            </a>
+            <a href="#" id="a_ticket" class="nav">
+                <i data-lucide="clipboard-list"></i>
+                All Tickets
+            </a>
+            <a href="#" id="settings" class="nav">
+                <i data-lucide="settings"></i>
+                Settings
+            </a>
+        </nav>
+        <hr>
+    </div>
+    
+    
+    <script>
+        lucide.createIcons();
+    </script>
 </body>
 </html>

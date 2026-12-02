@@ -1,2 +1,5 @@
-# HelpDesk
-Web application for the IT employee where one can report any technical problems and the IT support team can manage and resolve those problems.
+# IT HelpDesk
+
+
+## About the Project
+A web-based IT Helpdesk and Incident Management System designed to help employees report technical issues through tickets and allow IT support administrators to manage, track, and resolve those issues.
