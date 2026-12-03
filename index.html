@@ -8,37 +8,45 @@
     <script src="https://unpkg.com/lucide@latest"></script>
 </head>
 <body>
-    <div class="sidebar">
-        <div id="heading">
-            <img id="help" src="helpdesk.jpg">
-            <h1 id="head">HelpDesk</h1>
+    <div class="container">
+        <div class="sidebar">
+            <div id="heading">
+                <img id="help" src="helpdesk.jpg">
+                <h1 id="head">HelpDesk</h1>
+            </div>
+            <hr>
+            <nav id="navigation">
+                <a href="#" id="home" class="nav">
+                    <i data-lucide="home"></i>
+                    Home
+                </a>
+                <a href="#" id="c_ticket" class="nav">
+                    <i data-lucide="plus-square"></i>
+                    Create Ticket
+                </a>
+                <a href="#" id="m_ticket" class="nav">
+                    <i data-lucide="ticket"></i>
+                    My Tickets
+                </a>
+                <a href="#" id="a_ticket" class="nav">
+                    <i data-lucide="clipboard-list"></i>
+                    All Tickets
+                </a>
+                <a href="#" id="settings" class="nav">
+                    <i data-lucide="settings"></i>
+                    Settings
+                </a>
+            </nav>
+            <hr>
         </div>
-        <hr>
-        <nav id="navigation">
-            <a href="#" id="home" class="nav">
-                <i data-lucide="home"></i>
-                Home
-            </a>
-            <a href="#" id="c_ticket" class="nav">
-                <i data-lucide="plus-square"></i>
-                Create Ticket
-            </a>
-            <a href="#" id="m_ticket" class="nav">
-                <i data-lucide="ticket"></i>
-                My Tickets
-            </a>
-            <a href="#" id="a_ticket" class="nav">
-                <i data-lucide="clipboard-list"></i>
-                All Tickets
-            </a>
-            <a href="#" id="settings" class="nav">
-                <i data-lucide="settings"></i>
-                Settings
-            </a>
-        </nav>
-        <hr>
-    </div>
-    
+
+
+        <main class="main_content">
+            <header class="top_bar">
+                <input type="text" id="search" name="Search" placeholder="Search ticket using TIcketID">
+            </header>
+        </main>
+    </div>    
     
     <script>
         lucide.createIcons();

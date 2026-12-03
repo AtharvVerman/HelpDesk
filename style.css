@@ -76,3 +76,45 @@ hr{
     gap: 12px;
     padding: 35px 35px 15px 30px;
 }
+
+
+
+.container {
+    display: flex;
+}
+
+.main_content {
+    flex: 1;
+    background-color: #F8FAFC;
+    min-height: 100vh;
+}
+
+.top_bar {
+    height: 85px;
+    display: flex;
+    align-items: center;
+    padding: 0 30px;
+    border-bottom: 1px solid #E2E8F0;
+}
+
+#search {
+    width: 480px;
+    height: 45px;
+    padding: 0 18px;
+    border: 1px solid #E2E8F0;
+    border-radius: 10px;
+    background-color: #FFFFFF;
+    font-size: 16px;
+    color: #0F172A;
+    outline: none;
+    box-sizing: border-box;
+}
+
+#search::placeholder {
+    color: #94A3B8;
+}
+
+#search:focus {
+    border-color: #3B82F6;
+    box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.12);
+}
