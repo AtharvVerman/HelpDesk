@@ -90,31 +90,111 @@ hr{
 }
 
 .top_bar {
-    height: 85px;
     display: flex;
     align-items: center;
-    padding: 0 30px;
+    justify-content: space-between;
+    padding: 15px 30px;
+    background-color: #FFFFFF;
     border-bottom: 1px solid #E2E8F0;
 }
 
-#search {
+.search_box {
     width: 480px;
     height: 45px;
-    padding: 0 18px;
+    display: flex;
+    align-items: center;
+    background-color: #FFFFFF;
     border: 1px solid #E2E8F0;
     border-radius: 10px;
-    background-color: #FFFFFF;
+    padding: 0 0 0 18px;
+    box-sizing: border-box;
+}
+
+#search {
+    flex: 1;
+    height: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
     font-size: 16px;
     color: #0F172A;
-    outline: none;
-    box-sizing: border-box;
 }
 
 #search::placeholder {
     color: #94A3B8;
 }
 
-#search:focus {
+#search_btn {
+    height: 100%;
+    width: 46px;
+    border: none;
+    border-left: 1px solid #E2E8F0;
+    background-color: #EFF6FF;
+    color: #3B82F6;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 12px;
+    border-radius: 0 8px 8px 0;
+}
+
+#search_btn:hover {
+    background-color: #DBEAFE;
+}
+
+#search_btn svg {
+    width: 20px;
+    height: 20px;
+}
+
+.search_box:focus-within {
     border-color: #3B82F6;
     box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.12);
+}
+
+.user_profile{
+    display: flex;
+    align-items: center;
+    color: #3B82F6;
+}
+
+#user{
+    background-color: #EFF6FF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 45px;
+    width: 45px;
+    border: none;
+    border-radius: 50%;
+}
+
+.user_profile {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #3B82F6;
+    cursor: pointer;
+}
+
+.user_details {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+#name {
+    font-size: 15px;
+    font-weight: 600;
+}
+
+#role {
+    color: #2c62bbf5;
+    font-size: 12px;
+}
+
+#drop {
+    width: 18px;
+    height: 18px;
 }

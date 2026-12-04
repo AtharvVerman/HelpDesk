@@ -43,7 +43,27 @@
 
         <main class="main_content">
             <header class="top_bar">
-                <input type="text" id="search" name="Search" placeholder="Search ticket using TIcketID">
+                <div class="search_box">
+                    <input type="text" id="search" placeholder="Search tickets...">
+
+                    <button id="search_btn">
+                        <i data-lucide="search"></i>
+                    </button>
+                </div>
+                
+
+                <div class="user_profile">
+                    <div id="user">
+                        <i data-lucide="user-round"></i>
+                    </div>
+
+                    <div class="user_details">
+                        <p id="name">Admin</p>
+                        <span id="role">IT Support</span>
+                    </div>
+                    <i data-lucide="chevron-down" id="drop"></i>
+                    
+                </div>
             </header>
         </main>
     </div>    
