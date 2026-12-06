@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,6 +8,7 @@
     <link rel="stylesheet" href="style.css">
     <script src="https://unpkg.com/lucide@latest"></script>
 </head>
+
 <body>
     <div class="container">
         <div class="sidebar">
@@ -50,7 +52,7 @@
                         <i data-lucide="search"></i>
                     </button>
                 </div>
-                
+
 
                 <div class="user_profile">
                     <div id="user">
@@ -62,14 +64,164 @@
                         <span id="role">IT Support</span>
                     </div>
                     <i data-lucide="chevron-down" id="drop"></i>
-                    
+
                 </div>
             </header>
+
+            <section class="welcome_banner">
+                <div class="welcome_text">
+                    <h1>Welcome to IT Helpdesk!</h1>
+                    <p>Report issues, track progress and get them resolved quickly.</p>
+                </div>
+
+                <div class="welcome_image">
+                    <!-- Support illustration goes here -->
+                </div>
+                <img src="help.jpg" id="welcome_banner_help">
+            </section>
+
+
+            <section class="stats_container">
+
+                <div class="stat_card total_tickets">
+                    <i data-lucide="ticket"></i>
+                    <div class="stat_details">
+                        <h2>12</h2>
+                        <p>Total Tickets</p>
+                    </div>
+                </div>
+
+                <div class="stat_card open_tickets">
+                    <i data-lucide="clock"></i>
+                    <div class="stat_details">
+                        <h2>5</h2>
+                        <p>Open</p>
+                    </div>
+                </div>
+
+                <div class="stat_card progress_tickets">
+                    <i data-lucide="refresh-cw"></i>
+                    <div class="stat_details">
+                        <h2>4</h2>
+                        <p>In Progress</p>
+                    </div>
+                </div>
+
+                <div class="stat_card resolved_tickets">
+                    <i data-lucide="circle-check"></i>
+                    <div class="stat_details">
+                        <h2>3</h2>
+                        <p>Resolved</p>
+                    </div>
+                </div>
+
+            </section>
+
+            <section class="dashboard_bottom">
+
+                <!-- Recent Tickets Section -->
+                <div class="recent_tickets">
+
+                    <div class="section_header">
+                        <h2>Recent Tickets</h2>
+                        <a href="#" class="view_all">View All</a>
+                    </div>
+
+                    <div class="ticket_table_container">
+                        <table class="ticket_table">
+
+                            <thead>
+                                <tr>
+                                    <th>Ticket ID</th>
+                                    <th>Subject</th>
+                                    <th>Priority</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+                                <tr>
+                                    <td>#TKT001</td>
+                                    <td>Internet Connection Issue</td>
+                                    <td><span class="priority high">High</span></td>
+                                    <td><span class="status open">Open</span></td>
+                                </tr>
+
+                                <tr>
+                                    <td>#TKT002</td>
+                                    <td>Unable to Login</td>
+                                    <td><span class="priority medium">Medium</span></td>
+                                    <td><span class="status progress">In Progress</span></td>
+                                </tr>
+
+                                <tr>
+                                    <td>#TKT003</td>
+                                    <td>Printer Not Working</td>
+                                    <td><span class="priority low">Low</span></td>
+                                    <td><span class="status resolved">Resolved</span></td>
+                                </tr>
+
+                                <tr>
+                                    <td>#TKT004</td>
+                                    <td>Software Installation</td>
+                                    <td><span class="priority medium">Medium</span></td>
+                                    <td><span class="status open">Open</span></td>
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+                    </div>
+
+                </div>
+
+
+                <!-- Quick Actions Section -->
+                <div class="quick_actions">
+
+                    <h2>Quick Actions</h2>
+
+                    <div class="action_buttons">
+
+                        <button class="action_btn">
+                            <i data-lucide="plus-circle"></i>
+                            <span>
+                                <strong>Create New Ticket</strong>
+                                <small>Report a new issue</small>
+                            </span>
+                            <i data-lucide="chevron-right"></i>
+                        </button>
+
+                        <button class="action_btn">
+                            <i data-lucide="ticket"></i>
+                            <span>
+                                <strong>View All Tickets</strong>
+                                <small>Track your reported issues</small>
+                            </span>
+                            <i data-lucide="chevron-right"></i>
+                        </button>
+
+                        <button class="action_btn">
+                            <i data-lucide="book-open"></i>
+                            <span>
+                                <strong>Knowledge Base</strong>
+                                <small>Find solutions and guides</small>
+                            </span>
+                            <i data-lucide="chevron-right"></i>
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </section>
+
         </main>
-    </div>    
-    
+    </div>
+
     <script>
         lucide.createIcons();
     </script>
 </body>
+
 </html>

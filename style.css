@@ -33,9 +33,14 @@ hr{
 }
 
 .sidebar{
-    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
     width: 250px;
+    height: 100vh;
+    overflow-y: auto;
     background-color: #1E293B;
+    box-sizing: border-box;
 }
 
 
@@ -81,12 +86,12 @@ hr{
 
 .container {
     display: flex;
+    margin-left: 250px;
 }
 
 .main_content {
-    flex: 1;
-    background-color: #F8FAFC;
-    min-height: 100vh;
+    width: 100%;
+    min-width: 0;
 }
 
 .top_bar {
@@ -143,6 +148,10 @@ hr{
     background-color: #DBEAFE;
 }
 
+#search_btn:active {
+    background-color: #bbd7fc;
+}
+
 #search_btn svg {
     width: 20px;
     height: 20px;
@@ -195,6 +204,289 @@ hr{
 }
 
 #drop {
+    width: 18px;
+    height: 18px;
+}
+
+.welcome_banner {
+    margin: 20px 22px;
+    padding: 35px 30px;
+    min-height: 100px;
+    border-radius: 16px;
+    background: linear-gradient(29deg, #1e293b, #3b82f6);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    overflow: hidden;
+}
+
+
+.welcome_text{
+    margin-bottom: 20px;
+}
+
+
+.welcome_text h1 {
+    color: white;
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.welcome_text p {
+    color: white;
+    font-size: 18px;
+}
+
+#welcome_banner_help{
+    height: 50px;
+}
+
+
+.stats_container {
+    margin: 20px 22px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.stat_card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 22px 25px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+}
+
+.stat_card i {
+    width: 42px;
+    height: 42px;
+}
+
+.stat_details h2 {
+    font-size: 28px;
+    color: #0f172a;
+    margin-bottom: 4px;
+}
+
+.stat_details p {
+    font-size: 15px;
+    color: #1e293b;
+}
+
+.total_tickets,
+.progress_tickets {
+    background-color: #bfdbfe;
+}
+
+.open_tickets {
+    background-color: #fde68a;
+}
+
+.resolved_tickets {
+    background-color: #bbf7d0;
+}
+
+.total_tickets i,
+.progress_tickets i {
+    color: #bfdbfe;
+}
+
+.open_tickets i {
+    color: #eab308;
+}
+
+.resolved_tickets i {
+    color: #16a34a;
+}
+
+
+/* Dashboard Bottom Section */
+
+.dashboard_bottom {
+    margin: 15px 22px;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+    align-items: stretch;
+}
+
+
+/* Recent Tickets */
+
+.recent_tickets {
+    background-color: white;
+    padding: 22px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.section_header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.section_header h2,
+.quick_actions h2 {
+    font-size: 20px;
+    color: #1e293b;
+}
+
+.view_all {
+    color: #3b82f6;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.view_all:hover {
+    text-decoration: underline;
+}
+
+
+/* Ticket Table */
+
+.ticket_table_container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.ticket_table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.ticket_table th {
+    padding: 13px 10px;
+    color: #64748b;
+    font-size: 13px;
+    font-weight: 600;
+    background-color: #f8fafc;
+    white-space: nowrap;
+}
+
+.ticket_table td {
+    padding: 16px 10px;
+    font-size: 14px;
+    color: #334155;
+    border-bottom: 1px solid #e2e8f0;
+    white-space: nowrap;
+}
+
+.ticket_table tbody tr:hover {
+    background-color: #f8fafc;
+}
+
+
+/* Priority Labels */
+
+.priority,
+.status {
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.high {
+    background-color: #fee2e2;
+    color: #dc2626;
+}
+
+.medium {
+    background-color: #fef3c7;
+    color: #d97706;
+}
+
+.low {
+    background-color: #dcfce7;
+    color: #16a34a;
+}
+
+
+/* Status Labels */
+
+.open {
+    background-color: #dbeafe;
+    color: #2563eb;
+}
+
+.progress {
+    background-color: #fef3c7;
+    color: #d97706;
+}
+
+.resolved {
+    background-color: #dcfce7;
+    color: #16a34a;
+}
+
+
+/* Quick Actions */
+
+.quick_actions {
+    background-color: white;
+    padding: 22px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.quick_actions h2 {
+    margin-bottom: 20px;
+}
+
+.action_buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.action_btn {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    background-color: white;
+    cursor: pointer;
+    text-align: left;
+    transition: 0.2s;
+}
+
+.action_btn:hover {
+    background-color: #f1f5f9;
+    border-color: #93c5fd;
+}
+
+.action_btn > i:first-child {
+    color: #3b82f6;
+    width: 22px;
+    height: 22px;
+}
+
+.action_btn span {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    gap: 5px;
+}
+
+.action_btn strong {
+    color: #1e293b;
+    font-size: 14px;
+}
+
+.action_btn small {
+    color: #64748b;
+    font-size: 12px;
+}
+
+.action_btn > i:last-child {
+    color: #94a3b8;
     width: 18px;
     height: 18px;
 }
