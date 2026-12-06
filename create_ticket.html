@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>create_ticket</title>
+    <link rel="stylesheet" href="common.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <div class="container">
+        <div class="sidebar">
+            <div id="heading">
+                <img id="help" src="helpdesk.jpg">
+                <h1 id="head">HelpDesk</h1>
+            </div>
+            <hr>
+            <nav id="navigation">
+                <a href="home.html" id="home" class="nav">
+                    <i data-lucide="home"></i>
+                    Home
+                </a>
+                <a href="#" id="c_ticket" class="nav">
+                    <i data-lucide="plus-square"></i>
+                    Create Ticket
+                </a>
+                <a href="#" id="m_ticket" class="nav">
+                    <i data-lucide="ticket"></i>
+                    My Tickets
+                </a>
+                <a href="#" id="a_ticket" class="nav">
+                    <i data-lucide="clipboard-list"></i>
+                    All Tickets
+                </a>
+                <a href="#" id="settings" class="nav">
+                    <i data-lucide="settings"></i>
+                    Settings
+                </a>
+            </nav>
+            <hr>
+        </div>
+
+
+        <main class="main_content">
+            <header class="top_bar">
+                <div class="search_box">
+                    <input type="text" id="search" placeholder="Search tickets...">
+
+                    <button id="search_btn">
+                        <i data-lucide="search"></i>
+                    </button>
+                </div>
+
+
+                <div class="user_profile">
+                    <div id="user">
+                        <i data-lucide="user-round"></i>
+                    </div>
+
+                    <div class="user_details">
+                        <p id="name">Admin</p>
+                        <span id="role">IT Support</span>
+                    </div>
+                    <i data-lucide="chevron-down" id="drop"></i>
+
+                </div>
+            </header>
+        </main>
+    </div>
+
+
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
