@@ -1,0 +1,105 @@
+.tickets {
+    background-color: white;
+    margin: 20px 35px 0px 30px;
+    padding: 22px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.ticket_table_container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.section_header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.section_header h2{
+    font-size: 20px;
+    color: #1e293b;
+}
+
+.view_all {
+    color: #3b82f6;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.view_all:hover {
+    text-decoration: underline;
+}
+
+.ticket_table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.ticket_table th {
+    padding: 13px 10px;
+    color: #64748b;
+    font-size: 13px;
+    font-weight: 600;
+    background-color: #f8fafc;
+    white-space: nowrap;
+}
+
+.ticket_table td {
+    padding: 16px 10px;
+    font-size: 14px;
+    color: #334155;
+    border-bottom: 1px solid #e2e8f0;
+    white-space: nowrap;
+}
+
+.ticket_table tbody tr:hover {
+    background-color: #f8fafc;
+}
+
+
+/* Priority Labels */
+
+.priority,
+.status {
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.high {
+    background-color: #fee2e2;
+    color: #dc2626;
+}
+
+.medium {
+    background-color: #fef3c7;
+    color: #d97706;
+}
+
+.low {
+    background-color: #dcfce7;
+    color: #16a34a;
+}
+
+
+/* Status Labels */
+
+.open {
+    background-color: #dbeafe;
+    color: #2563eb;
+}
+
+.progress {
+    background-color: #fef3c7;
+    color: #d97706;
+}
+
+.resolved {
+    background-color: #dcfce7;
+    color: #16a34a;
+}

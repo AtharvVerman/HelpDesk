@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Ticket</title>
+    <link rel="stylesheet" href="common.css">
+    <link rel="stylesheet" href="my_ticket.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+    <div class="container">
+        <div class="sidebar">
+            <div id="heading">
+                <img id="help" src="helpdesk.jpg">
+                <h1 id="head">HelpDesk</h1>
+            </div>
+            <hr>
+            <nav id="navigation">
+                <a href="home.html" id="home" class="nav">
+                    <i data-lucide="home"></i>
+                    Home
+                </a>
+                <a href="create_ticket.html" id="c_ticket" class="nav">
+                    <i data-lucide="plus-square"></i>
+                    Create Ticket
+                </a>
+                <a href="my_ticket.html" id="m_ticket" class="nav">
+                    <i data-lucide="ticket"></i>
+                    My Tickets
+                </a>
+                <a href="all_ticket.html" id="a_ticket" class="nav">
+                    <i data-lucide="clipboard-list"></i>
+                    All Tickets
+                </a>
+                <a href="#" id="settings" class="nav">
+                    <i data-lucide="settings"></i>
+                    Settings
+                </a>
+            </nav>
+            <hr>
+        </div>
+
+        <div class="main_content">
+            <header class="top_bar">
+                <div class="search_box">
+                    <input type="text" id="search" placeholder="Search tickets...">
+
+                    <button id="search_btn">
+                        <i data-lucide="search"></i>
+                    </button>
+                </div>
+
+
+                <div class="user_profile">
+                    <div id="user">
+                        <i data-lucide="user-round"></i>
+                    </div>
+
+                    <div class="user_details">
+                        <p id="name">Admin</p>
+                        <span id="role">IT Support</span>
+                    </div>
+                    <i data-lucide="chevron-down" id="drop"></i>
+
+                </div>
+            </header>
+
+            <div class="tickets">
+
+                <div class="section_header">
+                    <h2>My Tickets</h2>
+                    <a href="#" class="view_all">View All</a>
+                </div>
+
+                <div class="ticket_table_container">
+                    <table class="ticket_table">
+
+                        <thead>
+                            <tr>
+                                <th>Ticket ID</th>
+                                <th>Subject</th>
+                                <th>Priority</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>#TKT001</td>
+                                <td>Internet Connection Issue</td>
+                                <td><span class="priority high">High</span></td>
+                                <td><span class="status open">Open</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>#TKT002</td>
+                                <td>Unable to Login</td>
+                                <td><span class="priority medium">Medium</span></td>
+                                <td><span class="status progress">In Progress</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>#TKT003</td>
+                                <td>Printer Not Working</td>
+                                <td><span class="priority low">Low</span></td>
+                                <td><span class="status resolved">Resolved</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>#TKT004</td>
+                                <td>Software Installation</td>
+                                <td><span class="priority medium">Medium</span></td>
+                                <td><span class="status open">Open</span></td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>

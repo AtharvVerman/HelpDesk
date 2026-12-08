@@ -27,11 +27,11 @@
                     <i data-lucide="plus-square"></i>
                     Create Ticket
                 </a>
-                <a href="#" id="m_ticket" class="nav">
+                <a href="my_ticket.html" id="m_ticket" class="nav">
                     <i data-lucide="ticket"></i>
                     My Tickets
                 </a>
-                <a href="#" id="a_ticket" class="nav">
+                <a href="all_ticket.html" id="a_ticket" class="nav">
                     <i data-lucide="clipboard-list"></i>
                     All Tickets
                 </a>
@@ -69,16 +69,17 @@
                 </div>
             </header>
             <section class="create_ticket">
-                <h1>Create Ticket</h1>
-                <p>Submit a new issue to IT support team.</p>
                 <div class="form_card">
+                    <h1>Create Ticket</h1>
+                    <p>Submit a new issue to IT support team.</p>
                     <form id="ticket_form" action="#" method="POST" enctype="multipart/form-data">
 
                         <!-- Subject -->
                         <div class="form_group">
                             <label for="subject">Subject <span>*</span></label>
 
-                            <input type="text" id="subject" name="subject" placeholder="Enter issue title..." required>
+                            <input type="text" id="subject" name="subject" placeholder="Enter issue title...">
+                            <p class="error_message" id="subject_error"></p>
                         </div>
 
 
@@ -95,6 +96,7 @@
                                     <option value="network">Network</option>
                                     <option value="other">Other</option>
                                 </select>
+                                <p class="error_message" id="category_error"></p>
                             </div>
 
 
@@ -107,6 +109,7 @@
                                     <option value="medium">Medium</option>
                                     <option value="high">High</option>
                                 </select>
+                                <p class="error_message" id="priority_error"></p>
                             </div>
 
                         </div>
@@ -117,7 +120,8 @@
                             <label for="description">Description <span>*</span></label>
 
                             <textarea id="description" name="description" rows="5"
-                                placeholder="Describe your issue in detail..." required></textarea>
+                                placeholder="Describe your issue in detail..."></textarea>
+                            <p class="error_message" id="description_error"></p>
                         </div>
 
 
@@ -127,11 +131,13 @@
                                 Attachment <small>(Optional)</small>
                             </label>
 
-                            <input type="file" id="attachment" name="attachment" accept=".jpg,.jpeg,.png,.pdf">
-
-                            <small class="file_note">
-                                Supported formats: JPG, PNG, PDF (Max 5MB)
-                            </small>
+                            <div class="attachment_box">
+                                <input type="file" id="attachment" name="attachment" accept=".jpg,.jpeg,.png,.pdf">
+                                <small class="file_note">
+                                    Supported formats: JPG, PNG, PDF (Max 5MB)
+                                </small>
+                                <p class="error_message" id="attachment_error"></p>
+                            </div>
                         </div>
 
 
@@ -139,7 +145,7 @@
                         <div class="form_actions">
                             <button type="submit" id="submit_ticket">
                                 <i data-lucide="send"></i>
-                                Submit Ticket
+                                Submit
                             </button>
                         </div>
 
@@ -154,6 +160,7 @@
     <script>
         lucide.createIcons();
     </script>
+    <script src="create_ticket.js"></script>
 </body>
 
 </html>
