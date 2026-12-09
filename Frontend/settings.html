@@ -4,9 +4,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Ticket</title>
+    <title>Settings</title>
     <link rel="stylesheet" href="common.css">
-    <link rel="stylesheet" href="my_ticket.css">
+    <link rel="stylesheet" href="settings.css">
     <script src="https://unpkg.com/lucide@latest"></script>
 </head>
 
@@ -43,7 +43,8 @@
             <hr>
         </div>
 
-        <div class="main_content">
+
+        <main class="main_content">
             <header class="top_bar">
                 <div class="search_box">
                     <input type="text" id="search" placeholder="Search tickets...">
@@ -67,66 +68,48 @@
 
                 </div>
             </header>
-
-            <div class="tickets">
-
-                <div class="section_header">
-                    <h2>My Tickets</h2>
-                    <a href="#" class="view_all">View All</a>
-                </div>
-
-                <div class="ticket_table_container">
-                    <table class="ticket_table">
-
-                        <thead>
-                            <tr>
-                                <th>Ticket ID</th>
-                                <th>Subject</th>
-                                <th>Priority</th>
-                                <th>Status</th>
-                            </tr>
-                        </thead>
-
-                        <tbody>
-                            <tr>
-                                <td>#TKT001</td>
-                                <td>Internet Connection Issue</td>
-                                <td><span class="priority high">High</span></td>
-                                <td><span class="status open">Open</span></td>
-                            </tr>
-
-                            <tr>
-                                <td>#TKT002</td>
-                                <td>Unable to Login</td>
-                                <td><span class="priority medium">Medium</span></td>
-                                <td><span class="status progress">In Progress</span></td>
-                            </tr>
-
-                            <tr>
-                                <td>#TKT003</td>
-                                <td>Printer Not Working</td>
-                                <td><span class="priority low">Low</span></td>
-                                <td><span class="status resolved">Resolved</span></td>
-                            </tr>
-
-                            <tr>
-                                <td>#TKT004</td>
-                                <td>Software Installation</td>
-                                <td><span class="priority medium">Medium</span></td>
-                                <td><span class="status open">Open</span></td>
-                            </tr>
-
-                        </tbody>
-
-                    </table>
-                </div>
-
+            <div class="setting_head">
+                <h1>Settings</h1>
+                <p>Manage your account and application preferences.</p>
             </div>
-        </div>
+            <section class="settings_page">
+
+                <div class="settings_option">
+                    <div class="setting">
+                        <div class="setting_icon profile_setting">
+                            <i data-lucide="user-round"></i>
+                        </div>
+                        <div class="setting_details">
+                            <h3>Profile Setting</h3>
+                            <p>Update name, email and profile information.</p>
+                        </div>
+                        <i data-lucide="chevron-right" id="right"></i>
+                    </div>
+                </div>
+
+
+                <div class="settings_option">
+                    <div class="setting">
+                        <div class="setting_icon change_setting">
+                            <i data-lucide="user-round"></i>
+                        </div>
+                        <div class="setting_details">
+                            <h3>Profile Setting</h3>
+                            <p>Update name, email and profile information.</p>
+                        </div>
+                        <i data-lucide="chevron-right" id="right"></i>
+                    </div>
+                </div>
+
+            </section>
+        </main>
     </div>
+
+
     <script>
         lucide.createIcons();
     </script>
+
 </body>
 
 </html>

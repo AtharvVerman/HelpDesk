@@ -1,0 +1,72 @@
+.setting_head {
+    margin: 25px 0px 0px 50px;
+}
+
+.setting_head h1 {
+    color: #1e293b;
+    margin-bottom: 4px;
+}
+
+.setting_head p {
+    font-size: 15px;
+    color: #64748b;
+}
+
+.settings_page {
+    background-color: white;
+    margin: 20px 35px 0px 30px;
+    padding: 22px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 22px;
+    align-items: start;
+}
+
+.setting_icon {
+    height: 45px;
+    width: 45px;
+    min-width: 45px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.profile_setting {
+    background-color: #bfdbfe;
+}
+
+.setting {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.setting:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transform: translateY(-2px);
+}
+
+.setting_details {
+    flex: 1;
+}
+
+.setting_details h3 {
+    margin: 0 0 6px;
+    font-size: 16px;
+    color: #1e293b;
+}
+
+.setting_details p {
+    margin: 0;
+    font-size: 13px;
+    color: #64748b;
+}
